@@ -1,4 +1,4 @@
-# Приватное пространство • Telegram Mini App
+# Ребусы в телеграмм • Telegram Mini App
 
 Монорепозиторий с React, TypeScript, Vite и PHP. Готовая сборка находится в каталоге deploy. Node.js на сервере не требуется.
 
