@@ -72,7 +72,7 @@ SELECT 13, 0, 'Напиши слово - это код доступа!', 'puzzle
 WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 13);
 
 INSERT INTO puzzles (id, type, question, image, answer, success_message)
-SELECT 14, 0, 'Напиши слово - это код доступа!', 'puzzle14.png', 'сорока',
+SELECT 14, 0, 'Напиши слово - это код доступа!', 'puzzle14.png', 'сито',
        'Признаю, сегодня ты оказался хитрее... Но уж в следующий раз я буду хитрее вдвойне!'
 WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 14);
 
