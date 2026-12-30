@@ -106,4 +106,67 @@ SELECT 20, 0, 'Напиши слово - это код доступа!', 'puzzle
        'Ступай, герой, ступай... Пока дорога свободна. Уж в следующий раз я встречу тебя с загадкой, достойной самого повелителя тьмы!'
 WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 20);
 
+INSERT INTO puzzles (id, type, question, image, answer, success_message)
+SELECT 21,
+       0,
+       'Напиши слово - это код доступа!',
+       'puzzle21.png',
+       'котлета',
+       'Ха! Сегодня тебе просто повезло... Но уж в следующий раз я загадаю нечто по-настоящему неразрешимое!'
+WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 21);
+
+INSERT INTO puzzles (id, type, question, image, answer, success_message)
+SELECT 22,
+       0,
+       'Напиши слово - это код доступа!',
+       'puzzle22.png',
+       'хлопушка',
+       'Не спеши радоваться! Уж в следующий раз твоя смекалка тебя не спасёт!'
+WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 22);
+
+INSERT INTO puzzles (id, type, question, image, answer, success_message)
+SELECT 23,
+       0,
+       'Напиши слово - это код доступа!',
+       'puzzle23.png',
+       'незабудка',
+       'Так-так... Похоже, я тебя недооценил. Но уж в следующий раз я учту эту досадную ошибку!'
+WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 23);
+
+INSERT INTO puzzles (id, type, question, image, answer, success_message)
+SELECT 24,
+       0,
+       'Напиши слово - это код доступа!',
+       'puzzle24.png',
+       'горизонт',
+       'Ликуй, пока можешь! Уж в следующий раз загадка будет такой, что даже мудрецы сойдут с ума!'
+WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 24);
+
+INSERT INTO puzzles (id, type, question, image, answer, success_message)
+SELECT 25,
+       0,
+       'Напиши слово - это код доступа!',
+       'puzzle25.png',
+       'блокнот',
+       'Глупая случайность! Уж в следующий раз я задам тебе вопрос, на который нет ответа!'
+WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 25);
+
+INSERT INTO puzzles (id, type, question, image, answer, success_message)
+SELECT 26,
+       0,
+       'Напиши слово - это код доступа!',
+       'puzzle26.png',
+       'ромб',
+       'Хм! Не думай, что победил! Уж в следующий раз я припасу для тебя загадку пострашнее дракона!'
+WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 26);
+
+INSERT INTO puzzles (id, type, question, image, answer, success_message)
+SELECT 27,
+       0,
+       'Напиши слово - это код доступа!',
+       'puzzle27.png',
+       'пешеход',
+       'Вот ведь проклятая сообразительность! Но уж в следующий раз я запутаю тебя так, что сам запутаюсь!'
+WHERE NOT EXISTS (SELECT 1 FROM puzzles WHERE id = 27);
+
 COMMIT;
