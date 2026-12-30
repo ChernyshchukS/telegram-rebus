@@ -3,8 +3,8 @@ declare(strict_types=1);
 ini_set('display_errors','0');
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
-require dirname(__DIR__).'/src/Telegram.php';
-require dirname(__DIR__).'/src/Bot.php';
+require dirname(__DIR__) . "/private" . '/src/Telegram.php';
+require dirname(__DIR__) . "/private" . '/src/Bot.php';
 function webhookReply(int $status): never {
     http_response_code($status);
     echo json_encode(['ok'=>$status===200]);
@@ -12,7 +12,7 @@ function webhookReply(int $status): never {
 }
 try{
     if($_SERVER['REQUEST_METHOD']!=='POST') webhookReply(405);
-    $cfg=require dirname(__DIR__).'/config.php';
+    $cfg = require dirname(__DIR__) . "/private" . '/config.php';
     if(!webhookAuthorized($cfg,$_SERVER['HTTP_X_TELEGRAM_BOT_API_SECRET_TOKEN']??null)) webhookReply(403);
     $admin=(int)($cfg['telegram_admin_id']??0);
     if($admin<=0||empty($cfg['bot_token'])) webhookReply(503);
